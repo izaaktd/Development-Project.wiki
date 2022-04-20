@@ -1,0 +1,1 @@
+Adding the Southwest image in VS Code required a unique line of code to determine where it can be found within the unique computers files
